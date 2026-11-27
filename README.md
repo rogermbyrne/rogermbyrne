@@ -1,6 +1,6 @@
 # Roger Byrne
 
-I'm Rog. I live in Leipzig. My title is Director of Sales & Partnerships, Carbon Ads (BuySellAds). I'm not a developer. I build things with AI tools.
+I'm Rog. I live in Leipzig. I'm not a developer. I build things with AI tools.
 
 I keep four lists. They're for dev-tool and AI companies looking for places to sponsor, and for developers looking for newsletters, podcasts, YouTube channels and communities.
 
